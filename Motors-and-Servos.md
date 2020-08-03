@@ -9,73 +9,50 @@ Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
 
 ### Examples:
 ```python
-motors(50, 20)      # sets Cutebot's motors so it turns right slowly
-motors(20, 50)      # sets Cutebot's motors so it turns left slowly
-motors(40, -40)   # sets Cutebot's motors so it spins clockwise slowly
-motors(-100, 100)   # sets Cutebot's motors so it spins counter-clockwise quickly
-motors(-50, -50)    # sets Cutebot's motors so it backs up at about half speed
+cutebot.motors(50, 20)      # sets Cutebot's motors so it turns right slowly
+cutebot.motors(20, 50)      # sets Cutebot's motors so it turns left slowly
+cutebot.motors(40, -40)     # sets Cutebot's motors so it spins clockwise slowly
+cutebot.motors(-100, 100)   # sets Cutebot's motors so it spins counter-clockwise quickly
+cutebot.motors(-50, -50)    # sets Cutebot's motors so it backs up at about half speed
+```
+
+## motorsOff()
+Turns off both motors by setting them to zero.
+
+### Parameters:
+None
+
+### Examples:
+```python
+cutebot.motorsOff()      # Stops Cutebot's motors
 ```
 
 ***
 
-# Lights
-## Headlights
-![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/headlights400.png)
-## headlights(_whichLight_, _colors_)
-Controls the two headlights.
+# Servo
+## servos(_whichServo_, _angleInDegrees_)
+Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
 
 ### Parameters:
-- **whichLight** (integer): there are four states to choose from 
-    > - 0 = Sets both lights to off
-    > - 1 = Sets left light only
-    > - 2 = Sets right light only
-    > - 3 = Sets both lights
-- **colors** (array of three integers): RGB color that will be displayed 
-    > - colors[0] = red
-    > - colors[1] = green
-    > - colors[2] = blue
+* **leftSpeed** (int) - speed of the left motor
+* **rightSpeed** (int) - speed of the right motor
 
 ### Examples:
 ```python
-black = [0, 0, 0]
-white = [255, 255, 255]
-pink = [255, 192, 203]
-red = [255, 0, 0]
+cutebot.servoMaxAngleInDegrees = 120     # This is **ONLY required** if you servos' maximum angle is not 180.
 
-headlights(0, black)          #Turns off the headlights
-headlights(1, pink)           #Sets the left headlight to pink
-headlights(2, red)            #Sets the right headlight to red
-headlights(3, [80, 255, 80])  #Sets both headlights to a light green color
+cutebot.servo(1, 45)                     # Set servo 1 to 45 degrees
+cutebot.servo(2, 90)                     # Set servo 2 to 90 degrees
+cutebot.servo(3, 120)                    # Set both servos to 120 degrees
 ```
 
-## Neopixels
-![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/neopixels400.png)
-## pixels(_whichLight_, _colors_)
-Controls the two neopixels.
+## centerServos()
+Sets both servos to the center of your servoMaxAngleInDegrees value. By default, servoMaxAngleInDegrees is set to 180 degrees.
 
 ### Parameters:
-- **whichLight** (integer): there are four states to choose from 
-    > - 0 = Sets both lights to off
-    > - 1 = Sets left light only
-    > - 2 = Sets right light only
-    > - 3 = Sets both lights
-- **colors** (array of three integers): RGB color that will be displayed 
-    > - colors[0] = red
-    > - colors[1] = green
-    > - colors[2] = blue
+None
 
 ### Examples:
 ```python
-black = [0, 0, 0]
-white = [255, 255, 255]
-pink = [255, 192, 203]
-red = [255, 0, 0]
-
-headlights(0, black)           #Turns off the headlights
-headlights(1, pink)            #Sets the left neopixel to pink
-headlights(2, red)             #Sets the right neopixel to red
-headlights(3, [80, 255, 80])   #Sets both neopixels to a light green color
+cutebot.centerServos()      # Centers both servos.
 ```
-
-## lightsOff()
-Turns off all headlights and neopixels.
