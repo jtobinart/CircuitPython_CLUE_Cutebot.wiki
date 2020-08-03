@@ -12,6 +12,8 @@ from cutebot import clue
 > ### Why, you might ask?
 > The clock setting for the i2c or IIC connection that Cutebot and CLUE use to talk is too fast normally for Cutebot. The CLUE's i2c clock speed has been slowed down to a quarter of its normal speed. Unfortunately, there isn't an easy way to do this outside of the adafruit_clue library. A copy of the adafruit_clue library has been made and is assessable through cutebot.py library. The touch features in the new adafruit_clue library, named cutebot_adafruit_clue.py, have been disabled because we use those pins for some of Cutebot's features.
 
-## Learning to use the cutebot library:
-There are a variety of functions you can use to access Cutebot's feature. These functions have broken up into groups to make them easier to find. 
+# Learning to use the cutebot library:
+There are a variety of functions you can use to access Cutebot's feature. These functions are broken up into groups. 
 * [Sounds and Lights](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sounds-and-Lights)
+* Motors and Servos
+* Sensors
