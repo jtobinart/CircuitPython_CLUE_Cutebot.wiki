@@ -1,0 +1,28 @@
+# Sounds
+![](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/labels400.png)
+## playTone(tone, duration)
+Plays a tone for a set duration.
+
+tone (int) - the frequency of the tones/music notes you want to play
+duration (float) - the number of seconds you want to play the tone
+
+
+
+tone | note
+------------ | -------------
+262 | C4
+294 | D4
+330 | E4
+349 | F4
+392 | G4
+440 | A4
+494 | B4
+
+```python
+# examples:
+playTone(294, 0.5)     # plays a C4 music note for half a second
+playTone(349, 1.0)     # plays a F3 music note for one second
+playTone(440, 2.2)     # plays a A4 music note for 2.2 seconds
+```
+
+# Lights
