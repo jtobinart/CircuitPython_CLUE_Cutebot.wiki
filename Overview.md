@@ -9,4 +9,4 @@ from cutebot import clue
 ```
 
 ## Why, you might ask?
-The clock setting for the i2C or iiC connection that Cutebot and CLUE use to talk is too fast normally for Cutebot. We have to slow it down to a quarter of the speed. Secondly, we need to disable some features that we aren't going to use. Right now that is just the touch features.
+The clock setting for the i2c or IIC connection that Cutebot and CLUE use to talk is too fast normally for Cutebot. The CLUE's i2c clock speed has been slowed down to a quarter of its normal speed. Unfortunately, there isn't an easy way to do this outside of the adafruit_clue library. A copy of the adafruit_clue library has been made and is assessable through cutebot.py library. The touch features in the new adafruit_clue library, named cutebot_adafruit_clue.py, have been disabled because we use those pins for some of Cutebot's features.
