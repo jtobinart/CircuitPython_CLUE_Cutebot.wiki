@@ -8,5 +8,5 @@ import cutebot
 from cutebot import clue
 ```
 
-## Why you might ask?
+## Why, you might ask?
 The clock setting for the i2C or iiC connection that Cutebot and CLUE use to talk is too fast normally for Cutebot. We have to slow it down to a quarter of the speed. Secondly, we need to disable some features that we aren't going to use. Right now that is just the touch features.
