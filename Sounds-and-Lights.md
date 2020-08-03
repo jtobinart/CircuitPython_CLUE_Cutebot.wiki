@@ -3,6 +3,7 @@
 ## playTone(tone, duration)
 Plays a tone for a set duration.
 
+Parameters:
 ```python
 # tone (int) - the frequency of the tones/music notes you want to play
 # duration (float) - the number of seconds you want to play the tone
