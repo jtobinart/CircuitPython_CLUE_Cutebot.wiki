@@ -1,5 +1,5 @@
 # Sounds
-![](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/labels400.png)
+![](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/speaker400.png)
 ## playTone(tone, duration)
 Plays a tone for a set duration from Cutebot's piezo speaker.
 
