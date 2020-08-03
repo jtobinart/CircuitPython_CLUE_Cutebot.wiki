@@ -4,10 +4,9 @@
 Plays a tone for a set duration.
 
 Parameters:
-```python
-# tone (int) - the frequency of the tones/music notes you want to play
-# duration (float) - the number of seconds you want to play the tone
-```
+* **tone** (int) - the _frequency_ of the tones/music notes you want to play
+* **duration** (float) - the number of _seconds_ you want to play the tone
+
 
 You can play around with different tones. Below are some commonly used tones.
 
