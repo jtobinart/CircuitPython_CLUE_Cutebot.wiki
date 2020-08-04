@@ -1,7 +1,7 @@
 # Sounds
 ## Speaker
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/speaker400.png)
-## playTone(_tone_, _duration_)
+## playTone(_tone_, _duration_) ---------------------------
 Plays a tone for a set duration from Cutebot's piezo speaker.
 
 ### Parameters:
@@ -23,9 +23,9 @@ tone | note
 
 ### Examples:
 ```python
-playTone(294, 0.5)     # plays a C4 music note for half a second
-playTone(349, 1.0)     # plays a F4 music note for one second
-playTone(440, 2.2)     # plays a A4 music note for 2.2 seconds
+cutebot.playTone(294, 0.5)     # plays a C4 music note for half a second
+cutebot.playTone(349, 1.0)     # plays a F4 music note for one second
+cutebot.playTone(440, 2.2)     # plays a A4 music note for 2.2 seconds
 ```
 
 ***
@@ -33,7 +33,7 @@ playTone(440, 2.2)     # plays a A4 music note for 2.2 seconds
 # Lights
 ## Headlights
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/headlights400.png)
-## headlights(_whichLight_, _colors_)
+## headlights(_whichLight_, _colors_) ---------------------------
 Controls the two headlights.
 
 ### Parameters:
@@ -54,15 +54,15 @@ white = [255, 255, 255]
 pink = [255, 192, 203]
 red = [255, 0, 0]
 
-headlights(0, black)          #Turns off the headlights
-headlights(1, pink)           #Sets the left headlight to pink
-headlights(2, red)            #Sets the right headlight to red
-headlights(3, [80, 255, 80])  #Sets both headlights to a light green color
+cutebot.headlights(0, black)          #Turns off the headlights
+cutebot.headlights(1, pink)           #Sets the left headlight to pink
+cutebot.headlights(2, red)            #Sets the right headlight to red
+cutebot.headlights(3, [80, 255, 80])  #Sets both headlights to a light green color
 ```
 
 ## Neopixels
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/neopixels400.png)
-## pixels(_whichLight_, _colors_)
+## pixels(_whichLight_, _colors_) ---------------------------
 Controls the two neopixels.
 
 ### Parameters:
@@ -83,11 +83,19 @@ white = [255, 255, 255]
 pink = [255, 192, 203]
 red = [255, 0, 0]
 
-headlights(0, black)           #Turns off the headlights
-headlights(1, pink)            #Sets the left neopixel to pink
-headlights(2, red)             #Sets the right neopixel to red
-headlights(3, [80, 255, 80])   #Sets both neopixels to a light green color
+cutebot.headlights(0, black)           #Turns off the headlights
+cutebot.headlights(1, pink)            #Sets the left neopixel to pink
+cutebot.headlights(2, red)             #Sets the right neopixel to red
+cutebot.headlights(3, [80, 255, 80])   #Sets both neopixels to a light green color
 ```
 
-## lightsOff()
+## lightsOff() ---------------------------
 Turns off all headlights and neopixels.
+
+### Parameters:
+None
+
+### Examples:
+```python
+cutebot.lightsOff()      # Centers both servos.
+```
