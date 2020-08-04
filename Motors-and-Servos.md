@@ -34,8 +34,10 @@ cutebot.motorsOff()      # Stops Cutebot's motors
 Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
 
 ### Parameters:
-* **leftSpeed** (int) - speed of the left motor
-* **rightSpeed** (int) - speed of the right motor
+- **whichServo** (integer): there are four states to choose from 
+    > - 1 = S1 Servo (0x05)
+    > - 2 = S2 Servo (0x06)
+    > - 3 = S1 and S2 Servos
 
 ### Examples:
 ```python
