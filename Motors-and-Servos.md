@@ -30,6 +30,8 @@ cutebot.motorsOff()      # Stops Cutebot's motors
 ***
 
 # Servo
+![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/servos400.png)
+
 ## servos(_whichServo_, _angleInDegrees_)
 Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
 
