@@ -15,5 +15,5 @@ from cutebot import clue
 # Learning to use the cutebot Library
 There are a variety of functions you can use to access Cutebot's feature. These functions are broken up into groups. 
 * [Sounds and Lights](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sounds-and-Lights)
-* Motors and Servos
-* Sensors
+* [Motors and Servos](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Motors-and-Servos)
+* [Sensors](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sensors)
