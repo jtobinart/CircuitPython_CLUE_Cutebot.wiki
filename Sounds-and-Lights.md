@@ -54,10 +54,10 @@ white = [255, 255, 255]
 pink = [255, 192, 203]
 red = [255, 0, 0]
 
-cutebot.headlights(0, black)          #Turns off the headlights
-cutebot.headlights(1, pink)           #Sets the left headlight to pink
-cutebot.headlights(2, red)            #Sets the right headlight to red
-cutebot.headlights(3, [80, 255, 80])  #Sets both headlights to a light green color
+cutebot.headlights(0, black)          # turns off the headlights
+cutebot.headlights(1, pink)           # sets the left headlight to pink
+cutebot.headlights(2, red)            # sets the right headlight to red
+cutebot.headlights(3, [80, 255, 80])  # sets both headlights to a light green color
 ```
 
 ## Neopixels
@@ -83,10 +83,10 @@ white = [255, 255, 255]
 pink = [255, 192, 203]
 red = [255, 0, 0]
 
-cutebot.headlights(0, black)           #Turns off the headlights
-cutebot.headlights(1, pink)            #Sets the left neopixel to pink
-cutebot.headlights(2, red)             #Sets the right neopixel to red
-cutebot.headlights(3, [80, 255, 80])   #Sets both neopixels to a light green color
+cutebot.headlights(0, black)           # turns off the headlights
+cutebot.headlights(1, pink)            # sets the left neopixel to pink
+cutebot.headlights(2, red)             # sets the right neopixel to red
+cutebot.headlights(3, [80, 255, 80])   # sets both neopixels to a light green color
 ```
 
 ## lightsOff() ---------------------------
@@ -97,5 +97,5 @@ None
 
 ### Examples:
 ```python
-cutebot.lightsOff()      # Centers both servos.
+cutebot.lightsOff()      # centers both servos.
 ```
