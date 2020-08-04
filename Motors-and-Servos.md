@@ -1,11 +1,11 @@
 # Motors
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/motors400.png)
 ## motors(_leftSpeed_, _rightSpeed_)
-Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
+Set Cutebot motors' speeds. Once the speed is set, the motors won't stop until they are set to zero, or the Cutebot is turned off. Motors' speed goes from -100 to 100. Positive numbers drive the motors forward and negative numbers drive them backward. (Speed: minimum = -100, stop = 0, and maximum = 100)
 
 ### Parameters:
-* **leftSpeed** (int) - speed of the left motor
-* **rightSpeed** (int) - speed of the right motor
+* **leftSpeed** (int) - speed of the left motor 
+* **rightSpeed** (int) - speed of the right motor (minimum: -100, stop = 0, and maximum = 100)
 
 ### Examples:
 ```python
@@ -29,11 +29,11 @@ cutebot.motorsOff()      # Stops Cutebot's motors
 
 ***
 
-# Servo
+# Servos
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/servos400.png)
 
 ## servos(_whichServo_, _angleInDegrees_)
-Changes the motor speed. (minimum: -100, stop = 0, and maximum = 100)
+Set the servos' angles in degrees. The maximum default angle is 180 degrees. Check your servos and set `cutebot.servoMaxAngleInDegrees =` your servos' maximum angle, if needed. (Angle: minimum = 0 and maximum = `cutebot.servoMaxAngleInDegrees`)
 
 ### Parameters:
 - **whichServo** (integer): there are four states to choose from 
