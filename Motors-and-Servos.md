@@ -24,7 +24,7 @@ None
 
 ### Examples:
 ```python
-cutebot.motorsOff()      # Stops Cutebot's motors
+cutebot.motorsOff()      # stops Cutebot's motors
 ```
 
 ***
@@ -44,9 +44,9 @@ Set the servos' angles in degrees. The maximum default angle is 180 degrees. Che
 ```python
 cutebot.servoMaxAngleInDegrees = 120     # This is **ONLY required** if you servos' maximum angle is not 180.
 
-cutebot.servo(1, 45)                     # Set servo 1 to 45 degrees
-cutebot.servo(2, 90)                     # Set servo 2 to 90 degrees
-cutebot.servo(3, 120)                    # Set both servos to 120 degrees
+cutebot.servo(1, 45)                     # set servo 1 to 45 degrees
+cutebot.servo(2, 90)                     # set servo 2 to 90 degrees
+cutebot.servo(3, 120)                    # set both servos to 120 degrees
 ```
 
 ## centerServos() ---------------------------
@@ -57,5 +57,5 @@ None
 
 ### Examples:
 ```python
-cutebot.centerServos()      # Centers both servos.
+cutebot.centerServos()      # centers both servos
 ```
