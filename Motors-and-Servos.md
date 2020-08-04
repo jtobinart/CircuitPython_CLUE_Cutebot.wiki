@@ -1,6 +1,6 @@
 # Motors
 ![Image of the speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/motors400.png)
-## motors(_leftSpeed_, _rightSpeed_)
+## motors(_leftSpeed_, _rightSpeed_) ---------------------------
 Set Cutebot's motor speeds. Once the speed is set, the motors won't stop until they are set to zero, or the Cutebot is turned off. Motor speeds range from -100 to 100. Positive numbers drive the motors forward and negative numbers drive them backward. (Speed: minimum = -100, stop = 0, and maximum = 100)
 
 ### Parameters:
@@ -16,7 +16,7 @@ cutebot.motors(-100, 100)   # sets Cutebot's motors so it spins counter-clockwis
 cutebot.motors(-50, -50)    # sets Cutebot's motors so it backs up at about half speed
 ```
 
-## motorsOff()
+## motorsOff() ---------------------------
 Turns off both motors by setting them to zero.
 
 ### Parameters:
@@ -31,8 +31,7 @@ cutebot.motorsOff()      # Stops Cutebot's motors
 
 # Servos
 ![image of speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/servos400.png)
-
-## servos(_whichServo_, _angleInDegrees_)
+## servos(_whichServo_, _angleInDegrees_) ---------------------------
 Set the servos' angles in degrees. The maximum default angle is 180 degrees. Check your servos and set `cutebot.servoMaxAngleInDegrees =` your servos' maximum angle, if needed. (Angle: minimum = 0 and maximum = `cutebot.servoMaxAngleInDegrees`)
 
 ### Parameters:
@@ -50,7 +49,7 @@ cutebot.servo(2, 90)                     # Set servo 2 to 90 degrees
 cutebot.servo(3, 120)                    # Set both servos to 120 degrees
 ```
 
-## centerServos()
+## centerServos() ---------------------------
 Sets both servos to the center of your servoMaxAngleInDegrees value. By default, servoMaxAngleInDegrees is set to 180 degrees. This is very useful when installing servo horns.
 
 ### Parameters:
