@@ -6,3 +6,7 @@ This wiki will help you get familiar with the functions in the cutebot library.
 * [Sounds and Lights](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sounds-and-Lights)
 * [Motors and Servos](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Motors-and-Servos)
 * [Sensors](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sensors)
+
+## Going Further
+Learn to use the Cutebot's IR sensor or CLUE's Bluetooth connection with the detailed in the [examples](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/tree/master/Examples) folder.
+
