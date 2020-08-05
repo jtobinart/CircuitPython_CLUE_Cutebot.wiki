@@ -9,7 +9,7 @@ None
 
 ### Examples:
 ```python
-pvalue = cutebot.getP1()      # sets the variable _pvalue_ equal to value of P1's _S_ pin at that moment
+pvalue = cutebot.getP1()      # sets the variable pvalue equal to value of P1's S pin at that moment
 print(cutebot.getP1())        # prints the value of P1's _S_ pin at that moment
 
 ```
@@ -22,8 +22,8 @@ None
 
 ### Examples:
 ```python
-pvalue = cutebot.getP2()      # sets the variable _pvalue_ equal to value of P2's _S_ pin at that moment
-print(cutebot.getP2())        # prints the value of P2's _S_ pin at that moment
+pvalue = cutebot.getP2()      # sets the variable pvalue equal to value of P2's S pin at that moment
+print(cutebot.getP2())        # prints the value of P2's S pin at that moment
 
 ```
 
@@ -39,8 +39,8 @@ None
 
 ### Examples:
 ```python
-pvalue = cutebot.getSonar()      # sets the variable _pvalue_ equal to value  at that moment
-print(cutebot.getSonar())        # prints the value of  at that moment
+pvalue = cutebot.getSonar()      # sets the variable pvalue equal to distance at that moment
+print(cutebot.getSonar())        # prints the distance at that moment
 
 ```
 
@@ -56,7 +56,7 @@ None
 
 ### Examples:
 ```python
-leftd, rightd = cutebot.getSonar()      # sets the variable _leftd_ and _rightd_ equal to sensors states at that moment
+leftd, rightd = cutebot.getSonar()      # sets the variable leftd and rightd equal to sensors states at that moment
 print(cutebot.getSonar())               # prints the sensors states at that moment
 
 ```
