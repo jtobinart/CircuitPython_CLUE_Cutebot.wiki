@@ -49,7 +49,7 @@ print(cutebot.getSonar())        # prints the value of  at that moment
 ## Line Tracking
 ![Image of the speaker's location](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/trackers400.png)
 ## getTracking() ---------------------------
-Reads the line tracking senors and returns two values. One for each sensor: left and right. The values are _True_ when the sensor over very dark color or _False_ when over a very light color.
+Reads the line tracking senors and returns two values. One for each sensor: left and right. The values returned are either _True_ when the sensor over very dark color or _False_ when over a very light color.
 
 ### Parameters:
 None
@@ -57,6 +57,6 @@ None
 ### Examples:
 ```python
 leftd, rightd = cutebot.getSonar()      # sets the variable _leftd_ and _rightd_ equal to sensors states at that moment
-print(cutebot.getSonar())        # prints the sensors states at that moment
+print(cutebot.getSonar())               # prints the sensors states at that moment
 
 ```
