@@ -42,7 +42,7 @@ Set the servos' angles in degrees. The maximum default angle is 180 degrees. Che
 
 ### Examples:
 ```python
-cutebot.servoMaxAngleInDegrees = 120     # This is **ONLY required** if you servos' maximum angle is not 180.
+cutebot.servoMaxAngleInDegrees = 120     # This is ONLY required if your servo's maximum angle is not 180.
 
 cutebot.servo(1, 45)                     # set servo 1 to 45 degrees
 cutebot.servo(2, 90)                     # set servo 2 to 90 degrees
