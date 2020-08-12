@@ -2,7 +2,7 @@
 ![labeled image of cutebot](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/labels400.png)
 
 ## Installation
-Follow Adafruit's CLUE Overview instructions under CircuitPython on CLUE. During the installation process, you will download the latest library bundle and transfer several libraries to the CLUE. Transfer the dependencies listed above as well to the lib folder. Download this repository and copy cutebot.py and cutebot_adafruit_clue.py over to your drive CIRCUITPY.
+Follow Adafruit's CLUE Overview instructions under CircuitPython on CLUE. During the installation process, you will download the latest library bundle and transfer several libraries to the CLUE. Transfer the dependencies listed above as well to the lib folder. Download this repository and copy _cutebot.mpy_ and _cutebot_adafruit_clue.mpy_ over to your drive CIRCUITPY. The _.mpy_ version of the files use a quarter to a third less memory.
 
 ## Importing
 The Cutebot has a variety of features that complement the CLUE board. This wiki will help you learn how to use them using the cutebot.py library. When you want to use CLUE's features, access them by importing clue from cutebot.py as shown below:
