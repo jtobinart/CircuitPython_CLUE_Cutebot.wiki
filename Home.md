@@ -8,5 +8,5 @@ This wiki will help you get familiar with the functions in the cutebot library.
 * [Sensors](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/wiki/Sensors)
 
 ## Going Further
-* Learn to use the Cutebot's IR sensor or CLUE's Bluetooth connection with the detailed in the [examples](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/tree/master/examples) folder.
+* Learn to use the Cutebot's IR sensor or CLUE's Bluetooth connection with the detailed in the [examples](https://github.com/jisforjt/CircuitPython-CLUE-Cutebot/tree/master/examples) folder.
 * Read the cutebot.py file for even more detailed information about cutebot and the way that the library interacts with it.
