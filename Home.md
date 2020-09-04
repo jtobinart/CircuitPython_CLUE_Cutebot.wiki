@@ -1,4 +1,4 @@
-## Welcome to the CLUE-Cutebot-CircuitPython wiki!
+## Welcome to the CircuitPython_CLUE_Cutebot wiki!
 ![labeled image of cutebot](https://github.com/jisforjt/CLUE-Cutebot-CircuitPython/blob/master/docs/images/cutebot400.png)
 
 This wiki will help you get familiar with the functions in the cutebot library.
