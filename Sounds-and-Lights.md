@@ -97,5 +97,5 @@ None
 
 ### Examples:
 ```python
-cutebot.lightsOff()      # centers both servos.
+cutebot.lightsOff()      # Turns off all LEDs.
 ```
